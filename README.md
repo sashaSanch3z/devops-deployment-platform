@@ -17,7 +17,7 @@ building, testing, and deploying a Python application.
 - [x] Set up a Python virtual environment
 - [x] Add `.gitignore`
 - [x] Add automated tests
-- [ ] Containerize the application with Docker
+- [x] Containerize the application with Docker
 - [ ] Set up CI/CD with GitHub Actions
 
 ## API
@@ -39,7 +39,7 @@ source .venv/bin/activate
 Install Flask:
 
 ```bash
-python -m pip install flask
+python -m pip install -r requirements.txt
 ```
 
 Start the application:
